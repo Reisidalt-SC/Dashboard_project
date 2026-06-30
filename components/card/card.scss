@@ -1,0 +1,52 @@
+.card {
+    background-color: var(--card--background);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px 10px 25px 10px;
+    gap: 15px;
+
+    .above_area {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .monetary_info {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            & span {
+                color: var(--light--grey);
+                font-size: 1.1rem;
+            }
+
+            & strong {
+                color: var(--grey--font);
+                font-size: 2.2rem;
+            }
+        }
+
+        .logo {
+            padding: 12px;
+            font-size: 1.2rem;
+            color: var(--card--background);
+            background-color: var(--green--color1);
+            border: none;
+            border-radius: 15px;
+        }
+    }
+
+    .below_area {
+        display: flex;
+        align-items: center;
+        .porcent_info {
+            display: flex;
+            gap: 8px;
+            color: var(--green--color1);
+            font-size: 1.1rem;
+        }
+    }
+
+}

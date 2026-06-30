@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green--color1: #95caff;
+    --green--colorHover: #8dc6ff;
+    --blue--emphasis: #34495e;
+    --grey--font: #424242;
+    --light--grey: #9d9d9d;
+    --background-color: #e4f1fe;
+    --card--background: #ffffff;
+    --input--background: #f1f8fe;
+    --red--color: #893359;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+
+@media(min-width:1024px) {
+    .main {
+        margin-left:105px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,47 @@
+.calendar_page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 32px;
+
+    .calendar_area {
+        padding: 20px;
+        gap: 30px;
+        display: flex;
+        flex-direction: column;
+
+        .week_days {
+            display: grid;
+            width: 100%;
+            margin-left: clamp(20px, 3vw, 80px);
+            grid-template-columns: repeat(7, 1fr);
+            gap: 10px;
+            list-style: none;
+        }
+
+        .calendar_days {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 10px;
+
+            .day {
+                height: 70px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 18px;
+                font-size: 1rem;
+                font-weight: bold;
+                background-color: var(--blue--emphasis);
+                color: var(--card--background);
+                border-radius: 8px;
+            }
+
+            .today {
+                background-color: var(--green--colorHover);
+            }
+        }
+
+    }
+}

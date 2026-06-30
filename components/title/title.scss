@@ -1,0 +1,14 @@
+.title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+
+    & h1 {
+        color: var(--grey--font);
+    }
+
+    & p {
+        color: var(--light--grey);
+    }
+}

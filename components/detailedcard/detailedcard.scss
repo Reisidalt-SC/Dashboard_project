@@ -1,0 +1,64 @@
+.detailed_card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 25px 10px 25px 10px;
+    border: none;
+    background-color: var(--card--background);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+
+    .above_area {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        
+        .logo {
+            padding: 10px;
+            background-color: var(--green--colorHover);
+            color: var(--blue--emphasis);
+            border-radius: 15px 10px 15px 10px;
+            border: none;
+            font-size: 1.5rem;
+        }
+
+        .transaction_info {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 1.5rem;
+            color: var(--grey--font);
+
+            .detailed_info {
+                display: flex;
+                gap: 5px;
+                color: var(--light--grey);
+                font-size: 1.1rem;
+            }
+        }
+    }
+
+    .below_area {
+        font-size: 1.8rem;
+        color: var(--grey--font);
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+
+        & button {
+            padding: 20px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--red--color);
+            color: var(--card--background);
+            border-radius: 15px 10px 15px 10px;
+            border: none;
+
+            & :hover {
+                cursor: pointer;
+            }
+        }
+    }
+}

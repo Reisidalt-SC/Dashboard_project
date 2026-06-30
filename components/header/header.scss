@@ -1,0 +1,106 @@
+.header {
+    background-color: var(--card--background);
+    width: 100%;
+    padding: 13px;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    z-index: 1;
+    border-radius: 20px 20px 0px 0px;
+    bottom: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:0 -1px 0 rgba(0, 0, 0, 0.04),0 -6px 20px rgba(0, 0, 0, 0.03);
+
+    .header_nav {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .nav_buttons {
+            flex: 1;
+            display: flex;
+            justify-content: space-around;
+            list-style: none;
+
+            & li{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column-reverse;
+                gap: 7px;
+                font-size: 1.1rem;
+
+                & a {
+                    font-size: 1.2rem;
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 10px;
+                    border-radius: 15px;
+                    color: var(--card--background);
+                    background: linear-gradient(to right, var(--green--color1), var(--green--colorHover), );
+                    border: none;
+                }
+            }
+        }
+    }
+}
+
+
+
+@media(min-width: 1024px) {
+    .header {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        background: transparent;
+        box-shadow: none;
+        left: 0;
+        top: 0;
+        width: 100px;
+
+        .header_nav {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .nav_buttons {
+                flex: 1;
+                display: flex;
+                gap: 25px;
+                flex-direction: column;
+                justify-content: space-around;
+                list-style: none;
+
+                & li{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-direction: column-reverse;
+                    gap: 7px;
+                    font-size: 1.1rem;
+
+                    & label {
+                        display:none;
+                    }
+
+                    & a {
+                        font-size: 1.2rem;
+                        text-decoration: none;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 10px;
+                        border-radius: 15px;
+                        color: var(--card--background);
+                        background: linear-gradient(to right, var(--green--color1), var(--green--colorHover), );
+                        border: none;
+                    }
+                }
+            }
+        }
+    }
+}
